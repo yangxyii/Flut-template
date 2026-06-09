@@ -1,133 +1,34 @@
+@import "./templates/flutbot/tailwind.css";
+
 * {
   box-sizing: border-box;
 }
 
-body {
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
   margin: 0;
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  background: #111827;
-  color: #0f172a;
+  overflow: hidden;
 }
 
-button {
+body {
+  background: #edeef7;
+  color: #0a1a2e;
+}
+
+button,
+input,
+textarea,
+select {
   font: inherit;
 }
 
-.app-shell {
-  min-height: 100vh;
-  display: grid;
-  place-items: center;
-  padding: 32px;
-  background:
-    radial-gradient(circle at top, rgba(74, 222, 128, 0.22), transparent 30%),
-    linear-gradient(180deg, #0f172a 0%, #111827 100%);
-}
-
-.phone {
-  width: min(390px, 100%);
-  min-height: 780px;
-  border-radius: 40px;
-  background: #edf2fb;
-  border: 8px solid #1f2937;
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+.generated-app-root {
+  width: 100%;
+  height: 100%;
   overflow: hidden;
-  display: flex;
-  flex-direction: column;
-}
-
-.topbar {
-  height: 88px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 22px;
-  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
-}
-
-.brand-dot {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: #16adfd;
-  color: white;
-  font-weight: 800;
-  border: 4px solid white;
-}
-
-.hero {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 28px;
-}
-
-.bot-icon {
-  width: 72px;
-  height: 72px;
-  border-radius: 24px;
-  display: grid;
-  place-items: center;
-  background: #4ade80;
-  color: white;
-  font-size: 28px;
-  margin-bottom: 20px;
-}
-
-.hero h1 {
-  margin: 0;
-  font-size: 28px;
-  line-height: 1.08;
-  letter-spacing: 0;
-}
-
-.hero p {
-  margin: 14px 0 0;
-  max-width: 280px;
-  color: #477196;
-  line-height: 1.5;
-}
-
-.runtime-card {
-  margin: 0 22px 18px;
-  padding: 16px;
-  border-radius: 18px;
-  background: white;
-  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
-  display: grid;
-  gap: 6px;
-}
-
-.runtime-card span {
-  font-size: 11px;
-  text-transform: uppercase;
-  color: #64748b;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-}
-
-.runtime-card code {
-  color: #0f172a;
-  font-size: 12px;
-  overflow-wrap: anywhere;
-}
-
-.bottom-nav {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-  padding: 14px 18px 22px;
-}
-
-.bottom-nav button {
-  height: 44px;
-  border: 0;
-  border-radius: 14px;
-  background: white;
-  color: #0f172a;
-  font-weight: 700;
+  background: #edeef7;
 }
